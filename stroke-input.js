@@ -221,7 +221,7 @@ class Comparer
 
     let noPhraseCompletions = !phraseCompletionFirstCodePoints.length;
     let phraseCompletionIndex = phraseCompletionFirstCodePoints.indexOf(firstCodePoint);
-    let firstCodePointMatchesPhraseCompletionCandidate = phraseCompletionIndex > 0;
+    let firstCodePointMatchesPhraseCompletionCandidate = phraseCompletionIndex > -1;
 
     let sortingRank = sortingRankFromCodePoint.get(firstCodePoint);
     let cjkBlockPenalty =
